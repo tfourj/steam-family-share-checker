@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/quickchecksection.tsx","./src/components/searchsection.tsx","./src/components/statussection.tsx","./src/hooks/useturnstile.ts","./src/services/api.ts","./src/utils/config.ts","./src/utils/constants.ts","./src/utils/steam.ts","./src/utils/types.ts"],"version":"5.9.3"}
